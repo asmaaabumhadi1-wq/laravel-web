@@ -48,6 +48,20 @@
                     <span>Dashboard</span></a>
             </li>
 
+            <!-- Nav Item - Tasks -->
+            <li class="nav-item">
+                <a class="nav-link" href="{{url('tasks')}}">
+                    <i class="fas fa-fw fa-tasks"></i>
+                    <span>Tasks</span></a>
+            </li>
+
+            <!-- Nav Item - Users -->
+            <li class="nav-item">
+                <a class="nav-link" href="{{url('users')}}">
+                    <i class="fas fa-fw fa-users"></i>
+                    <span>Users</span></a>
+            </li>
+
             <!-- Divider -->
             <hr class="sidebar-divider">
 

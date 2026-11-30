@@ -1,5 +1,6 @@
 ﻿@extends('layouts.app')
 @section('content')
+    <h1 class="h3 mb-4 text-gray-800">Tasks List</h1>
     <div class="container mt-4">
         <div class="offset-md-2 col-md-8">
             <div class="card">
@@ -15,8 +16,11 @@
                         <!-- Task Name -->
                         <div class="mb-3">
                             <label for="task-name" class="form-label">Task</label>
-                            <input type="text" name="name" id="task-name" class="form-control" value="{{$task->name}}">
+                            <input type="text" name="name" id="task-name" class="form-control @error('name') is-invalid @enderror" value="{{$task->name}}" required>
                         </div>
+                        @error('name')
+                            <div class="alert alert-danger">{{ $message }}</div>
+                        @enderror
 
                         <!-- Update Task Button -->
                         <div>
@@ -37,8 +41,11 @@
                         <!-- Task Name -->
                         <div class="mb-3">
                             <label for="task-name" class="form-label">Task</label>
-                            <input type="text" name="name" id="task-name" class="form-control" value="">
+                            <input type="text" name="name" id="task-name" class="form-control @error('name') is-invalid @enderror" value="" required>
                         </div>
+                        @error('name')
+                            <div class="alert alert-danger">{{ $message }}</div>
+                        @enderror
 
                         <!-- Add Task Button -->
                         <div>
